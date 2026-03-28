@@ -1,0 +1,1283 @@
+word,frequency,spelling,confidence,reason
+अंग्रेज़ी,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+अंडरवियर,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+अंडे,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+अंत,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+अंततः,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+अंतरपरस्पर,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+अंतरराष्ट्रीय,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+अंतरों,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+अंदाजा,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+अंधकार,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+अकेला,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+अक्टूबर,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+अक्षर,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+अक्सर,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+अगर,5,correct spelling,high,"High corpus frequency (5), passes ortho"
+अग्नि,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+अच्छा,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+अच्छी,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+अजीब,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+अटलांटिक,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+अड़ी,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+अणुओं,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+अतीत,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+अत्यधिक,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+अदालत,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+अधिक,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+अधिकांश,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+अधीक्षक,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+अध्ययन,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+अनुकूलित,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+अनुच्छेद,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+अनुभव,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+अनुमान,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+अनुशंसा,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+अनुसरण,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+अनुसार,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+अन्य,8,correct spelling,high,"High corpus frequency (8), passes ortho"
+अपना,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+अपनी,7,correct spelling,high,"High corpus frequency (7), passes ortho"
+अपने,5,correct spelling,high,"High corpus frequency (5), passes ortho"
+अपिरिचित,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+अपेक्षाकृत,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+अफवाहों,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+अफ़्रीका,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+अफ़्रीकी,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+अफ्रीकी,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+अब,4,correct spelling,medium,"Medium corpus frequency (4), passes ortho"
+अभिमानी,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+अभिव्यक्तियों,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+अभी,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+अभ्यारण,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+अमेज़न,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+अमेरिका,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+अमेरिकियों,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+अमेरिकी,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+अरब,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+अरस्तू,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+अलग,4,correct spelling,medium,"Medium corpus frequency (4), passes ortho"
+अलगाव,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+अलावा,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+अल्पाइन,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+अवधि,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+अवलोकन,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+अवसर,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+असभ्य,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+असर,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+अस्थिर,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+अस्पताल,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+अहंकारी,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+अहमियत,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+आंकड़ा,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+आइसलैंड,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+आएगी,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+आकर्षित,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+आकलन,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+आकाश,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+आख़िरी,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+आग,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+आगे,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+आगेपीछे,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+आज,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+आतंकवाद,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+आता,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+आदि,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+आधार,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+आधी,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+आधुनिक,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+आप,8,correct spelling,high,"High corpus frequency (8), passes ortho"
+आपके,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+आपको,6,correct spelling,high,"High corpus frequency (6), passes ortho"
+आपने,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+आबादी,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+आम,7,correct spelling,high,"High corpus frequency (7), passes ortho"
+आमतौर,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+आयोग,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+आयोजन,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+आयोडीन,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+आरोपी,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+आर्थिक,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+आर्मी,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+आवरण,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+आवश्यक,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+आवश्यकता,4,correct spelling,medium,"Medium corpus frequency (4), passes ortho"
+आवाज़,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+आविष्कार,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+आवेदन,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+आसपास,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+आसमान,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+आसान,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+आसानी,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+इंच,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+इंजीनियर्स,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+इंटरनेट,3,correct spelling,high,Known English loanword in Devanagari
+इंसानी,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+इटैलियन,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+इतिहास,4,correct spelling,medium,"Medium corpus frequency (4), passes ortho"
+इन,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+इनकार,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+इनमें,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+इन्हें,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+इरदुगान,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+इलाके,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+इलाकों,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+इस,9,correct spelling,high,"High corpus frequency (9), passes ortho"
+इसका,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+इसके,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+इसने,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+इसमें,5,correct spelling,high,"High corpus frequency (5), passes ortho"
+इसलिए,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+इससे,5,correct spelling,high,"High corpus frequency (5), passes ortho"
+इसी,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+इसे,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+इस्तेमाल,8,correct spelling,high,"High corpus frequency (8), passes ortho"
+ईंधन,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+ईसा,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+ईसाई,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+ईस्टर,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+उच्च,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+उड़ाना,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+उतना,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+उत्तर,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+उत्तरी,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+उत्पादन,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+उत्पादों,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+उत्सर्जन,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+उत्सव,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+उनका,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+उनकी,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+उनके,7,correct spelling,high,"High corpus frequency (7), passes ortho"
+उनमें,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+उनसे,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+उन्हें,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+उन्होंने,5,correct spelling,high,"High corpus frequency (5), passes ortho"
+उपकरणों,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+उपनगर,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+उपनिवेशवादियों,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+उपप्रधान,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+उपयोग,9,correct spelling,high,"High corpus frequency (9), passes ortho"
+उपलब्ध,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+उपेक्षा,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+उपेक्षित,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+उपोष्णकटिबंधीय,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+उम्र,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+उल्लंघन,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+उष्णकटिबंध,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+उस,6,correct spelling,high,"High corpus frequency (6), passes ortho"
+उसका,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+उसकी,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+उसके,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+उसने,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+उसी,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+उसे,5,correct spelling,high,"High corpus frequency (5), passes ortho"
+ऊंचाई,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+ऊर्जा,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+एंटीक,4,correct spelling,medium,"Medium corpus frequency (4), passes ortho"
+एक,40,correct spelling,high,"High corpus frequency (40), passes ortho"
+एकमात्र,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+एजेंसियां,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+एजेंसी,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+एडेनब्रुक,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+एथलीट,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+एथलीटों,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+एफएए,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+एम्बे,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+एरिक,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+ऐश,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+ऐसा,5,correct spelling,high,"High corpus frequency (5), passes ortho"
+ऐसी,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+ऐसे,4,correct spelling,medium,"Medium corpus frequency (4), passes ortho"
+ऑप्टिक,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+ऑफ़,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+ऑब्ज़र्वेशन,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+ऑयल,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+ऑरोरा,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+ऑलिव,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+ऑस्ट्रेलिया,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+ओनरशिप,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+ओर,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+ओलंपिक,4,correct spelling,medium,"Medium corpus frequency (4), passes ortho"
+ओली,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+ओल्डरिच,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+ओहियो,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+औपचारिक,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+औपनिवेशिक,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+और,104,correct spelling,high,"High corpus frequency (104), passes ortho"
+कंट्रोल,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+कंपनी,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+कंप्यूटर,2,correct spelling,high,Known English loanword in Devanagari
+कंफेडेरशन,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+कई,15,correct spelling,high,"High corpus frequency (15), passes ortho"
+कटा,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+कटौती,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+कड़ी,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+कपड़ों,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+कभीकभी,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+कम,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+कमजोर,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+कमी,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+कर,16,correct spelling,high,"High corpus frequency (16), passes ortho"
+करके,5,correct spelling,high,"High corpus frequency (5), passes ortho"
+करता,13,correct spelling,high,"High corpus frequency (13), passes ortho"
+करती,5,correct spelling,high,"High corpus frequency (5), passes ortho"
+करते,10,correct spelling,high,"High corpus frequency (10), passes ortho"
+करना,9,correct spelling,high,"High corpus frequency (9), passes ortho"
+करनी,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+करने,21,correct spelling,high,"High corpus frequency (21), passes ortho"
+करवाया,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+करीब,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+करेगी,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+कलाकार,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+कहती,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+कहते,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+कहा,6,correct spelling,high,"High corpus frequency (6), passes ortho"
+कहानी,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+का,51,correct spelling,high,"High corpus frequency (51), passes ortho"
+कांगोलीज़,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+कांग्रेस,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+कान,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+काफ़ी,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+काफी,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+काम,7,correct spelling,high,"High corpus frequency (7), passes ortho"
+कार,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+कार्ड,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+कार्बन,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+कार्य,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+काला,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+काले,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+कि,25,correct spelling,high,"High corpus frequency (25), passes ortho"
+किए,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+किनारे,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+किमी,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+किया,19,correct spelling,high,"High corpus frequency (19), passes ortho"
+किराया,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+किलोमीटर,4,correct spelling,high,Known English loanword in Devanagari
+किसी,10,correct spelling,high,"High corpus frequency (10), passes ortho"
+की,98,correct spelling,high,"High corpus frequency (98), passes ortho"
+कीट,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+कीटविज्ञानियों,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+कीटों,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+कुख्यात,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+कुछ,14,correct spelling,high,"High corpus frequency (14), passes ortho"
+के,175,correct spelling,high,"High corpus frequency (175), passes ortho"
+केंद्र,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+केंद्रक,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+केंद्रित,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+केंद्रीय,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+केबिन,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+केमिकल,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+केवल,4,correct spelling,medium,"Medium corpus frequency (4), passes ortho"
+कैट्स,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+कैम्ब्रिज,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+कैल्शियम,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+कॉर्ड,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+कॉर्प्स,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+को,67,correct spelling,high,"High corpus frequency (67), passes ortho"
+कोई,14,correct spelling,high,"High corpus frequency (14), passes ortho"
+क्यों,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+क्योंकि,9,correct spelling,high,"High corpus frequency (9), passes ortho"
+क्रस्ट,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+क्रांतिकारी,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+क्रिया,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+क्रिस,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+क्षतिग्रस्त,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+क्षेत्र,4,correct spelling,medium,"Medium corpus frequency (4), passes ortho"
+क्षेत्रों,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+खंडेलवाल,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+खड़े,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+खतरनाक,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+खरीद,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+खरोंच,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+ख़ज़ाने,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+ख़तरनाक,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+ख़त्म,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+खाती,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+खाली,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+खास,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+खींच,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+खुद,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+खूबियां,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+खूबियों,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+खेल,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+खो,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+खोज,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+गंभीर,6,correct spelling,high,"High corpus frequency (6), passes ortho"
+गई,8,correct spelling,high,"High corpus frequency (8), passes ortho"
+गए,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+गठन,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+गतिरोध,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+गतिविधि,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+गया,24,correct spelling,high,"High corpus frequency (24), passes ortho"
+गर्म,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+गर्मी,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+गांजे,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+गाड़ी,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+गायक,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+गुजरने,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+गुज़रना,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+गुना,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+गैरयहूदी,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+गैलन,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+गैलेक्सी,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+गोभी,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+गोमा,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+गोरिल्ला,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+गोली,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+गौरले,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+ग्यारहवें,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+ग्रह,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+ग्रीक,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+ग्रीनलैंड,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+ग्रेट,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+घटक,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+घटता,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+घटना,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+घटनाएँ,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+घर,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+घुटनों,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+घूमने,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+घोषणा,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+घोषणापत्र,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+चंद्र,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+चक्कर,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+चट्टानों,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+चढ़ाई,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+चमचमाते,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+चमड़े,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+चर्चा,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+चर्चों,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+चलते,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+चलना,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+चलने,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+चलाने,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+चांद,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+चांदी,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+चारों,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+चार्ट,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+चालकों,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+चाहिए,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+चिल्लाने,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+चीज़ों,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+चीतल,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+चीन,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+चुकी,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+चुनिंदा,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+चूंकि,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+चेक,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+चेतावनी,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+चेहरे,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+चॉकलेट,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+छप्पन,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+छलांग,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+छात्र,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+छात्रों,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+छाया,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+छिपकलियों,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+छोटा,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+छोटी,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+छोटे,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+जकार्ता,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+जगह,6,correct spelling,high,"High corpus frequency (6), passes ortho"
+जगहों,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+जड़ों,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+जनजातियों,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+जब,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+जबकि,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+जमीन,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+जर्मनी,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+जलवायु,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+जहां,4,correct spelling,medium,"Medium corpus frequency (4), passes ortho"
+जहाज़ों,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+जहाजों,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+ज़रिए,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+ज़रूरत,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+ज़रूरी,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+ज़्यादा,8,correct spelling,high,"High corpus frequency (8), passes ortho"
+ज़्यादातर,6,correct spelling,high,"High corpus frequency (6), passes ortho"
+जा,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+जांच,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+जाएंगे,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+जाएगी,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+जाता,18,correct spelling,high,"High corpus frequency (18), passes ortho"
+जाती,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+जाते,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+जानकारी,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+जाना,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+जाने,7,correct spelling,high,"High corpus frequency (7), passes ortho"
+जापान,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+जारी,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+जितना,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+जिनके,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+जिमनास्टिक्स,4,correct spelling,medium,"Medium corpus frequency (4), passes ortho"
+जियानकार्लो,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+जिस,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+जिसका,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+जिसके,5,correct spelling,high,"High corpus frequency (5), passes ortho"
+जिसने,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+जिसमें,7,correct spelling,high,"High corpus frequency (7), passes ortho"
+जिससे,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+जिसे,6,correct spelling,high,"High corpus frequency (6), passes ortho"
+जीर्ण,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+जीर्णोद्धार,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+जीवन,4,correct spelling,medium,"Medium corpus frequency (4), passes ortho"
+जीवित,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+जीवों,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+जुड़ा,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+जूस,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+जेरी,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+जेलिनेक,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+जैसी,4,correct spelling,medium,"Medium corpus frequency (4), passes ortho"
+जैसे,6,correct spelling,high,"High corpus frequency (6), passes ortho"
+जैसेजैसे,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+जो,16,correct spelling,high,"High corpus frequency (16), passes ortho"
+जोड़ा,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+ज्ञान,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+ज्यादा,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+ज्वालामुखी,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+झटके,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+झूठ,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+टकरा,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+टमाटर,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+टाइगर्स,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+टीम,1,correct spelling,high,Known English loanword in Devanagari
+टीरेक्स,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+टीशर्ट,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+टूटने,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+टूटफूट,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+टूरिंग,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+टूल,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+टेलीविजन,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+टैक्स,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+टैक्सी,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+टॉक,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+ट्यूना,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+ट्रंप,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+ट्रांसपोर्ट,5,correct spelling,high,"High corpus frequency (5), passes ortho"
+ट्राउज़र,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+ट्रेकिंग,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+ट्रेज़र,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+ठंड,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+ठिकाना,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+डंडी,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+डायनासोर,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+डिग्री,1,correct spelling,high,Known English loanword in Devanagari
+डिनर,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+डॉ,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+ढंकने,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+ढके,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+ढूंढ,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+ढूंढना,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+ढूंढा,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+तंत्र,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+तंत्रिका,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+तक,12,correct spelling,high,"High corpus frequency (12), passes ortho"
+तकनीक,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+तकनीकी,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+तकनीकों,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+तट,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+तटीय,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+तत्वों,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+तब,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+तम्बाकू,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+तरह,17,correct spelling,high,"High corpus frequency (17), passes ortho"
+तरीका,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+तरीकों,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+तलछट,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+तहत,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+तांबे,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+तापमान,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+तीस,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+तीसरी,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+तुर्की,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+तुलना,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+तूफ़ान,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+तेज़,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+तेरह,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+तैयब,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+तैर,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+तैरना,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+तो,7,correct spelling,high,"High corpus frequency (7), passes ortho"
+तोड़,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+तौर,8,correct spelling,high,"High corpus frequency (8), passes ortho"
+था,26,correct spelling,high,"High corpus frequency (26), passes ortho"
+थिएटर,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+थी,9,correct spelling,high,"High corpus frequency (9), passes ortho"
+थे,12,correct spelling,high,"High corpus frequency (12), passes ortho"
+थोड़े,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+दक्षिण,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+दक्षिणी,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+दर्रे,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+दर्शकों,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+दल,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+दशक,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+दसवां,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+दस्तावेज़,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+दहाड़,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+दार्शनिक,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+दावा,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+दिए,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+दिखाया,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+दिन,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+दिनों,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+दिमाग,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+दिया,13,correct spelling,high,"High corpus frequency (13), passes ortho"
+दी,6,correct spelling,high,"High corpus frequency (6), passes ortho"
+दीवार,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+दुखद,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+दुनिया,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+दुर्घटना,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+दुर्भाग्य,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+दुर्भाग्यपूर्ण,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+दुर्व्यवहार,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+दुश्मन,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+दूध,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+दूर,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+दूरी,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+दूसरा,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+दूसरे,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+दूसरों,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+दृढ़ता,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+देख,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+देखने,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+देखी,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+देगी,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+देता,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+देते,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+देना,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+देने,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+देश,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+देशों,5,correct spelling,high,"High corpus frequency (5), passes ortho"
+दो,7,correct spelling,high,"High corpus frequency (7), passes ortho"
+दोनों,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+दौड़,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+दौरान,6,correct spelling,high,"High corpus frequency (6), passes ortho"
+द्वारा,6,correct spelling,high,"High corpus frequency (6), passes ortho"
+द्विपक्षीय,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+द्वीप,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+धर्मयुद्ध,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+धर्मशास्त्र,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+धातु,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+धातुएं,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+धार्मिक,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+धुआं,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+धूप,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+धूल,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+धैर्य,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+ध्यान,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+ध्वनि,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+नई,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+नकारें,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+नक्शा,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+नज़दीकी,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+नज़रिया,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+नदियों,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+नदी,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+नमी,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+नर्व,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+नशे,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+नहीं,31,correct spelling,high,"High corpus frequency (31), passes ortho"
+नागरिकों,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+नाभिक,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+नाम,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+नामक,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+नायरागोंगो,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+निकल,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+निकलने,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+निकालने,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+नियंत्रण,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+नियमों,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+निर्धारण,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+निर्धारित,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+निर्मित,7,correct spelling,high,"High corpus frequency (7), passes ortho"
+निर्वासित,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+निवासी,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+निष्कर्ष,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+निहित,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+नुकसान,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+नुक़सान,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+ने,23,correct spelling,high,"High corpus frequency (23), passes ortho"
+नेक्स्टजेन,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+नेशनल,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+नॉनएग्रेशन,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+नॉर्स,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+नोटेशन,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+नौसैनिक,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+न्यूट्रॉन,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+पंखों,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+पंजे,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+पकाए,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+पक्षियों,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+पचाना,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+पड़ता,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+पड़ती,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+पड़े,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+पड़ेगा,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+पता,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+पत्तियों,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+पत्र,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+पत्रकारों,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+पदार्थ,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+पनीर,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+पपड़ियां,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+पर,47,correct spelling,high,"High corpus frequency (47), passes ortho"
+परंपरा,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+परंपरागत,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+परत,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+परतों,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+परमाणु,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+परिकल्पनाओं,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+परिणामस्वरूप,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+परिभाषा,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+परिभाषित,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+परिवार,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+परिसरों,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+परिस्थिति,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+परीक्षण,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+परेड,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+पर्यटक,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+पर्यटकों,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+पर्यावरण,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+पश्चिम,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+पश्चिमी,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+पहचान,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+पहनना,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+पहलवानों,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+पहली,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+पहले,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+पहाड़ी,4,correct spelling,medium,"Medium corpus frequency (4), passes ortho"
+पहुंच,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+पहुंचना,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+पहुंचाएं,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+पा,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+पाँच,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+पांचमैचों,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+पाठ्यक्रम,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+पानी,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+पामेला,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+पाया,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+पार,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+पारंपरिक,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+पारस्परिक,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+पार्क,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+पालन,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+पासपोर्ट,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+पिचू,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+पिरामिड,4,correct spelling,medium,"Medium corpus frequency (4), passes ortho"
+पीछे,5,correct spelling,high,"High corpus frequency (5), passes ortho"
+पीड़ित,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+पीढ़ी,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+पीते,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+पुनर्जन्म,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+पुनर्संयोजन,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+पुराने,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+पुरुष,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+पुरुषों,5,correct spelling,high,"High corpus frequency (5), passes ortho"
+पुलिस,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+पूरा,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+पूरी,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+पूरे,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+पूर्व,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+पूर्वी,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+पूलों,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+पृथ्वी,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+पेट,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+पेड़ों,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+पेय,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+पेरिस,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+पेश,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+पैक्ट,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+पैरों,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+पोटैशियम,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+पोलैंड,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+पोहुकुटावा,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+पौधे,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+पौधों,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+प्रकाश,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+प्रकाशित,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+प्रकृति,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+प्रक्रिया,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+प्रचलित,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+प्रणाली,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+प्रतिक्रिया,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+प्रतियोगी,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+प्रतिशत,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+प्रत्येक,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+प्रदर्शनों,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+प्रदान,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+प्रदूषण,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+प्रधानमंत्री,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+प्रभाव,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+प्रभावित,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+प्रभावी,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+प्रयोग,4,correct spelling,medium,"Medium corpus frequency (4), passes ortho"
+प्रवृत्ति,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+प्रवेश,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+प्रसव,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+प्रस्तुत,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+प्राइड,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+प्राइमेट्स,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+प्राचीन,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+प्राचीनकाल,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+प्राथमिक,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+प्रार्थनाएं,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+प्रियजनों,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+प्रीक्रिश्चयन,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+प्रेरित,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+प्रोग्राम,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+प्रोटीन,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+प्रोटॉन,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+प्रोत्साहित,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+प्रोफ़ेसर,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+प्लांट,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+फलियों,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+फलों,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+फ़र्ग्यूसन,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+फ़र्टिलिटी,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+फ़ायदेमंद,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+फ़िल्म,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+फ़ीचर,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+फ़ोटो,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+फ़ोटोग्राफ़रों,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+फ़ोटोसिंथेसिस,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+फ़ोन,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+फ़्रांस,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+फ़्री,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+फ़्रेंच,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+फ़्रैंक,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+फिरौन,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+फिशिचेला,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+फैला,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+बंगाल,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+बंदरगाह,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+बंधी,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+बकवास,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+बग,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+बचत,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+बचने,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+बचाना,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+बचाव,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+बच्चों,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+बजाय,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+बजे,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+बटन,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+बड़ा,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+बड़ी,5,correct spelling,high,"High corpus frequency (5), passes ortho"
+बड़े,6,correct spelling,high,"High corpus frequency (6), passes ortho"
+बढ़,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+बढ़ावा,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+बताती,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+बताया,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+बदल,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+बदलाव,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+बन,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+बनने,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+बना,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+बनाए,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+बनाएगी,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+बनाकर,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+बनाते,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+बनाना,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+बनाया,4,correct spelling,medium,"Medium corpus frequency (4), passes ortho"
+बनी,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+बने,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+बम,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+बयान,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+बर्फ,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+बल,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+बलों,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+बल्कि,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+बसाया,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+बहाव,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+बहुत,9,correct spelling,high,"High corpus frequency (9), passes ortho"
+बहुपक्षीय,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+बांग्लादेशी,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+बांध,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+बांधने,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+बांधों,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+बाकी,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+बाघ,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+बाटलिक,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+बाढ़,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+बात,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+बातचीत,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+बाद,9,correct spelling,high,"High corpus frequency (9), passes ortho"
+बार,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+बारिश,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+बारे,5,correct spelling,high,"High corpus frequency (5), passes ortho"
+बार्बुल्स,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+बार्ब्स,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+बाल,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+बालासुब्रमण्यम,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+बावजूद,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+बाहरी,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+बिंदु,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+बिंदुओं,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+बिना,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+बिल्लियाँ,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+बिल्लियां,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+बीच,4,correct spelling,medium,"Medium corpus frequency (4), passes ortho"
+बीबर,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+बीमारी,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+बुक,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+बुझा,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+बूट,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+बेचने,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+बेतरतीब,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+बेलारूसी,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+बेल्जियम,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+बेशक,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+बेस,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+बेहतर,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+बेहतरीन,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+बेहिचक,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+बोडाबोडा,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+बोरेलिस,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+बोल,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+ब्रिटिश,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+ब्रिटेन,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+ब्रेड,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+ब्लू,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+ब्लॉग,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+ब्लॉगिंग,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+भजन,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+भयानक,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+भरी,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+भले,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+भवनों,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+भारतीय,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+भाषा,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+भिन्नता,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+भी,29,correct spelling,high,"High corpus frequency (29), passes ortho"
+भूकंप,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+भूभौतिकी,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+भूमध्य,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+भोग,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+भोजन,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+भ्रमण,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+मंच,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+मंडल,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+मंत्री,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+मछली,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+मतलब,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+मदद,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+मध्य,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+मध्यपूर्व,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+मन,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+मनाना,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+मनाने,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+मनुष्य,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+मनोविज्ञान,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+मरने,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+मलार,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+मशहद,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+महंगा,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+महत्व,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+महसूस,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+महाद्वीप,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+महासागर,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+महासागरों,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+महिला,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+महिलाएं,5,correct spelling,high,"High corpus frequency (5), passes ortho"
+महीने,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+मांस,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+माउंटेनीयरिंग,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+माचू,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+मात्रा,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+मादक,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+माध्यम,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+मानकों,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+मानते,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+मानव,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+माना,4,correct spelling,medium,"Medium corpus frequency (4), passes ortho"
+मामले,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+मामलों,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+मार,4,correct spelling,medium,"Medium corpus frequency (4), passes ortho"
+मार्ग,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+मार्गदर्शन,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+मार्गों,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+मार्टेली,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+माहौल,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+मिल,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+मिलता,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+मिलने,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+मिला,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+मिलाता,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+मिले,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+मिशेल,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+मिस्रियों,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+मील,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+मुक्त,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+मुख्य,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+मुश्किल,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+मूर्खतापूर्ण,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+मूल,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+मृत,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+में,105,correct spelling,high,"High corpus frequency (105), passes ortho"
+मेंडोज़ा,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+मेरी,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+मैं,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+मैंग्रोव,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+मोटरसाइकिल,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+मोटाई,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+मोर्चे,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+मौज़ूदगी,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+मौजूद,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+मौजूदगी,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+मौत,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+मौसम,5,correct spelling,high,"High corpus frequency (5), passes ortho"
+मौसमी,5,correct spelling,high,"High corpus frequency (5), passes ortho"
+यदि,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+यह,34,correct spelling,high,"High corpus frequency (34), passes ortho"
+यहां,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+यहूदी,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+या,23,correct spelling,high,"High corpus frequency (23), passes ortho"
+यातायात,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+यात्रा,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+यात्रियों,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+यात्री,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+युग,5,correct spelling,high,"High corpus frequency (5), passes ortho"
+युद्ध,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+यूएस,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+यूएसए,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+यूएसओसी,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+यूक्रेनी,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+यूनियन,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+यूनिवर्सिटी,1,correct spelling,high,Known English loanword in Devanagari
+यूरोप,4,correct spelling,medium,"Medium corpus frequency (4), passes ortho"
+यूरोपियन,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+ये,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+योजनाओं,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+रखकर,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+रखते,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+रखना,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+रखने,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+रजब,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+रनवे,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+रस्म,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+रस्मों,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+रहती,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+रहने,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+रहा,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+रहे,8,correct spelling,high,"High corpus frequency (8), passes ortho"
+रहें,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+रहेगा,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+राजनीतिक,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+राजू,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+राज्य,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+राज्यों,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+रात,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+रातोंरात,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+राष्ट्र,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+राष्ट्रपति,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+रासायनिक,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+रिगा,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+रिपोर्टों,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+रिसॉर्ट,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+रुक,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+रुचिकर,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+रूप,12,correct spelling,high,"High corpus frequency (12), passes ortho"
+रेखा,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+रेड,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+रेडियो,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+रेडियोधर्मी,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+रेत,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+रैचिस,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+रॉयल,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+रोकने,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+रोगी,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+रोज़ाना,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+रोडंट्स,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+लंबे,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+लक्खा,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+लक्ष्य,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+लगता,6,correct spelling,high,"High corpus frequency (6), passes ortho"
+लगती,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+लगभग,7,correct spelling,high,"High corpus frequency (7), passes ortho"
+लगा,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+लगाया,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+लगेगा,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+लग्ज़री,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+लड़ाई,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+लाखों,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+लाते,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+लाने,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+लायक,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+लाल,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+लिए,36,correct spelling,high,"High corpus frequency (36), passes ortho"
+लिखते,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+लिखा,4,correct spelling,medium,"Medium corpus frequency (4), passes ortho"
+लिगिन्स,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+ली,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+लूंग,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+लूज़,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+लूना,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+ले,4,correct spelling,medium,"Medium corpus frequency (4), passes ortho"
+लेकिन,12,correct spelling,high,"High corpus frequency (12), passes ortho"
+लेखन,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+लेटिन,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+लेता,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+लेना,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+लेबल,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+लोकप्रिय,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+लोग,10,correct spelling,high,"High corpus frequency (10), passes ortho"
+लोगों,5,correct spelling,high,"High corpus frequency (5), passes ortho"
+लौटने,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+वजह,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+वन्य,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+वन्यजीव,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+वयस्कों,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+वर्गीय,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+वर्तनी,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+वर्षीय,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+वह,11,correct spelling,high,"High corpus frequency (11), passes ortho"
+वहीं,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+वाइल्ड,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+वाक्य,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+वातावरण,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+वाला,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+वाली,5,correct spelling,high,"High corpus frequency (5), passes ortho"
+वाले,12,correct spelling,high,"High corpus frequency (12), passes ortho"
+वालों,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+वास्तविक,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+वाहनों,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+विकसित,4,correct spelling,medium,"Medium corpus frequency (4), passes ortho"
+विकास,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+विक्टोरिया,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+विखंडन,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+विचार,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+विचारों,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+विजिल,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+विज्ञान,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+विपरीत,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+विमान,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+विरोधी,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+विवाहित,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+विशेष,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+वीं,6,correct spelling,high,"High corpus frequency (6), passes ortho"
+वीज़ा,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+वृद्ध,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+वे,6,correct spelling,high,"High corpus frequency (6), passes ortho"
+वैज्ञानिक,4,correct spelling,medium,"Medium corpus frequency (4), passes ortho"
+वैवाहिक,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+वैश्विक,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+वोंग,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+व्यक्ति,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+व्यक्तिगत,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+व्यवधान,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+व्याकरण,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+व्याख्या,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+व्याख्याएं,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+व्यापक,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+व्यापार,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+शक्तिशाली,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+शताब्दी,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+शत्रुतापूर्ण,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+शनिवार,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+शब्द,6,correct spelling,high,"High corpus frequency (6), passes ortho"
+शरीर,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+शहर,8,correct spelling,high,"High corpus frequency (8), passes ortho"
+शहरों,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+शांति,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+शांतिवाद,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+शाफ्ट,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+शामिल,5,correct spelling,high,"High corpus frequency (5), passes ortho"
+शायद,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+शार्पनर,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+शासन,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+शिकायत,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+शिपबोर्ड,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+शीत,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+शुरुआत,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+शुरुआती,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+शुरू,8,correct spelling,high,"High corpus frequency (8), passes ortho"
+शेखर,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+शेर,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+शैली,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+शो,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+शोध,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+शोधकर्ताओं,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+शोर,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+शौचालय,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+श्रद्धांजलि,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+संकेतक,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+संक्रमण,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+संचार,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+संज्ञा,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+संदिग्धों,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+संदेश,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+संधि,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+संधियों,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+संपूर्ण,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+संबंधित,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+संभव,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+संभावना,4,correct spelling,medium,"Medium corpus frequency (4), passes ortho"
+संभावित,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+संयुक्त,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+संरचनाओं,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+संवेदनाएं,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+संसाधनों,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+संस्कृतियों,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+सकता,7,correct spelling,high,"High corpus frequency (7), passes ortho"
+सकती,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+सकते,6,correct spelling,high,"High corpus frequency (6), passes ortho"
+सकारात्मक,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+सके,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+सक्षम,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+सगास,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+सच,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+सड़क,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+सड़कों,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+सतह,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+सत्रह,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+सदी,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+सन,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+सपनों,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+सप्ताहांत,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+सफल,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+सफ़ारी,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+सफेद,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+सब,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+सबसे,12,correct spelling,high,"High corpus frequency (12), passes ortho"
+सबूतों,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+सभी,7,correct spelling,high,"High corpus frequency (7), passes ortho"
+समझ,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+समझा,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+समय,15,correct spelling,high,"High corpus frequency (15), passes ortho"
+समर्थन,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+समस्या,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+समाज,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+समाजीकरण,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+समाजों,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+समाप्त,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+समिति,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+समुद्रों,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+समूह,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+समूहों,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+सम्मान,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+सरकार,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+सरकारों,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+सर्दियों,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+सलाह,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+सवाना,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+सवाल,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+सशक्त,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+सस्ते,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+सहयोग,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+सहित,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+सही,4,correct spelling,medium,"Medium corpus frequency (4), passes ortho"
+सा,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+सांस्कृतिक,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+साइट,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+साई,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+सात,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+साथ,19,correct spelling,high,"High corpus frequency (19), passes ortho"
+साथसाथ,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+साथी,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+साफ़,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+सामग्री,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+सामना,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+सामाजिक,5,correct spelling,high,"High corpus frequency (5), passes ortho"
+सामान,6,correct spelling,high,"High corpus frequency (6), passes ortho"
+सामान्य,5,correct spelling,high,"High corpus frequency (5), passes ortho"
+साल,4,correct spelling,medium,"Medium corpus frequency (4), passes ortho"
+सालों,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+सिंगापुर,4,correct spelling,medium,"Medium corpus frequency (4), passes ortho"
+सिंह,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+सिएन,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+सिगरटें,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+सिटिंग,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+सितारों,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+सिद्धांत,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+सिनसिनाटी,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+सिम्युलेट,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+सिरा,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+सिरे,6,correct spelling,high,"High corpus frequency (6), passes ortho"
+सिर्फ़,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+सिलसिला,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+सिस्टम,4,correct spelling,high,Known English loanword in Devanagari
+सीखने,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+सीज़ियम,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+सीधे,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+सुंदरबन,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+सुधार,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+सुधारने,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+सुनते,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+सुनामी,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+सुपरजी,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+सुरक्षित,5,correct spelling,high,"High corpus frequency (5), passes ortho"
+सूक्ष्म,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+सूर्य,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+से,66,correct spelling,high,"High corpus frequency (66), passes ortho"
+सेंग,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+सैजिटेरियस,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+सैद्धांतिक,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+सैनिकों,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+सैर,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+सोचते,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+सोने,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+सोलंकी,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+सोलहवें,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+सोवियत,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+सोवियतपॉलिश,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+सौर,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+स्कायलाइन,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+स्की,4,correct spelling,medium,"Medium corpus frequency (4), passes ortho"
+स्कूल,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+स्क्रीन,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+स्टैंडिंग,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+स्टोरी,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+स्थान,4,correct spelling,medium,"Medium corpus frequency (4), passes ortho"
+स्थानांतरित,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+स्थानीय,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+स्थित,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+स्थिति,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+स्पष्ट,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+स्पष्टीकरण,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+स्पाइनल,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+स्पेक्ट्रम,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+स्प्रिंग,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+स्प्रिंगबोक्स,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+स्वतंत्र,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+स्वतंत्रता,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+स्वरूप,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+स्वागत,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+स्वीकार,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+हत्या,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+हफ़्तों,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+हम,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+हमला,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+हमारे,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+हमेशा,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+हर,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+हांगकांग,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+हांलांकि,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+हाथों,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+हानि,3,correct spelling,medium,"Medium corpus frequency (3), passes ortho"
+हार,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+हार्बर,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+हालत,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+हालाँकि,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+हालांकि,7,correct spelling,high,"High corpus frequency (7), passes ortho"
+हिम,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+हिसाब,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+हिस्सा,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+हिस्से,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+ही,16,correct spelling,high,"High corpus frequency (16), passes ortho"
+हुआ,5,correct spelling,high,"High corpus frequency (5), passes ortho"
+हुई,4,correct spelling,medium,"Medium corpus frequency (4), passes ortho"
+हुए,8,correct spelling,high,"High corpus frequency (8), passes ortho"
+हेल्थकेयर,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+है,148,correct spelling,high,"High corpus frequency (148), passes ortho"
+हैं,58,correct spelling,high,"High corpus frequency (58), passes ortho"
+है।,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+हॉट,1,incorrect spelling,medium,Hapax + ends abruptly without halant (likely truncation)
+हो,9,correct spelling,high,"High corpus frequency (9), passes ortho"
+हों,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+होंगे,1,correct spelling,low,Hapax legomenon — rare but structurally valid
+होगा,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+होगी,2,correct spelling,medium,"Medium corpus frequency (2), passes ortho"
+होता,8,correct spelling,high,"High corpus frequency (8), passes ortho"
+होती,9,correct spelling,high,"High corpus frequency (9), passes ortho"
+होते,9,correct spelling,high,"High corpus frequency (9), passes ortho"
+होने,14,correct spelling,high,"High corpus frequency (14), passes ortho"

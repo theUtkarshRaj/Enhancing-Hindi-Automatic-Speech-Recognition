@@ -1,0 +1,3 @@
+Model,Std WER (%),Lattice WER (%),Delta (pp)
+Whisper-small baseline,87.77,75.78,-11.99
+Whisper-small fine-tuned,64.15,50.99,-13.16

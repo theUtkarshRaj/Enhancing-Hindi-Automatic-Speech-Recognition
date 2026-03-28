@@ -1,0 +1,3 @@
+Model,Test Set,WER (%)
+Whisper-small (pretrained baseline),FLEURS hi_in test,87.77
+"Whisper-small (fine-tuned, ckpt-60)",FLEURS hi_in test,64.15
